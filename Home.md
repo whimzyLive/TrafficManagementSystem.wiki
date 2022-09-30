@@ -8,3 +8,6 @@ The theme is to create an application (non-GUI) that can be used to simulate tra
 - Architecture - how does everything work together? (e.g. can they share the software design patterns they used)
 - Scaling - can it do 2 lights, 10 lights per intersection etc.
 - Future Proof - can I quickly add a View Layer to then show the simulation
+
+## Releases
+- [V1.0.0](./V1.0.0)
